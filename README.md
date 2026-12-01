@@ -7,10 +7,9 @@ Official async Rust client for the public Crawlora API. It provides generated
 endpoint helpers, typed request parameters and response models, API-key and JWT
 authentication, configurable retries, and pagination helpers.
 
-[Website](https://crawlora.net?utm_source=github&utm_medium=referral&utm_campaign=crawlora-rust-sdk) ·
-[API docs](https://crawlora.net/docs?utm_source=github&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=api-docs) ·
-[Pricing](https://crawlora.net/pricing?utm_source=github&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=pricing) ·
-[Create an account](https://crawlora.net/signup?utm_source=github&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=signup)
+[Website](https://crawlora.net?utm_source=github&utm_medium=referral&utm_campaign=crawlora-rust-sdk) · [API docs](https://crawlora.net/docs?utm_source=github&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=api-docs)
+
+[Try in Playground](https://crawlora.net/playground/bing-search?utm_source=crates.io&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=playground) · [Sign up](https://crawlora.net/signup?utm_source=crates.io&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=crates.io&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=crates.io&utm_medium=referral&utm_campaign=crawlora-rust-sdk&utm_content=pricing)
 
 - **Rust:** 1.88 or newer
 - **Async runtime:** Tokio
